@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nostra</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />  
+
+    <!-- Bootstrap CSS -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    
+    <!-- Font Awesome CDN Link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZmK9Oa6p/We3hVXnYw1u3L2ylzuqKfdKlfG/eSrtxUkn"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    /> 
+
+ <!-- CSS File -->
+    <link rel="stylesheet" href="style.css" />     
+
+      </head> 
+
+   <body>
+  <div>
+    <!--Navbar -->
+    <nav class="navbar">
+      <h1 class="title-heading">Nostra</h1> 
+
+       
+
+      <div class="navbar-links">
+        <p class="navbar-link"><a href="index.html">Home</a></p>
+        <p class="navbar-link"><a href="collection.html">Collections</a></p>
+        <p class="navbar-link"><a href="contact.html">Contact</a></p>
+      </div> 
+      
+
+      <div class="navbar-menu-toggle" onclick="showNavbar()">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </nav> 
+
+    <!--Side Navbar-->
+    <div class="side-navbar">
+      <p style="text-align: right" onclick="closeNavbar()">
+        <i class="fa-solid fa-xmark"></i>
+      </p>
+
+      <div class="side-navbar-links">
+        <p class="side-navbar-link"><a href="index.html">Home</a></p>
+        <p class="side-navbar-link"><a href="collection.html">Collections</a></p>
+        <p class="side-navbar-link"><a href="contact.html">Contact</a></p>
+      </div>
+    </div> 
+  </div> 
+   
+
+    <div class="nav-buttons d-flex flex-row justify-content-center align-items-center">
+        <button onclick="openModal('login')">Login</button>
+        <button onclick="openModal('signup')" class="signup-btn">Signup</button>
+    </div> 
+    
+</nav>
+
+
+<!-- MODAL -->
+  <div id="authModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <!-- LOGIN FORM -->
+        <div id="loginForm">
+            <h1 class="log-in-button">Login</h1>
+
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Password">
+
+            <button class="primary-btn">Login</button>
+
+            <p>Don't have an account?
+                <span class="link" onclick="switchForm('signup')">Signup</span>
+            </p>
+        </div>
+
+
+        <!-- SIGNUP FORM -->
+        <div id="signupForm" style="display:none;">
+            <h2>Create Account</h2>
+
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Password">
+
+            <button class="primary-btn">Signup</button>
+
+            <p>Already have an account?
+                <span class="link" onclick="switchForm('login')">Login</span>
+            </p>
+        </div>
+    </div>
+</div>  
+
+
+
+    <!--Header-->
+
+    <div class="header d-flex flex-row justify-content-center align-items-center">
+      <div class="hero shadow-lg p-5 mb-5 bg-body rounded ">
+        <h1 class="hero-banner-title">Style Made for Everyday Life</h1> 
+       
+        <p class="banner-discription">Everyday styles. Effortless comfort.
+Fresh looks, soft fabrics, and fits that move with you.</p> 
+        <button class="hero-button"><a href="collection.html"></a>Shop Collection</button> 
+       
+         </div>
+        </div>
+      
+      </div>  
+       <div class="hero-banner d-flex flex-row justify-content-center align-items-center">
+       
+        <img
+          class="header-image"
+          src="https://img.freepik.com/free-vector/fashion-sale-with-discount-template_23-2148936503.jpg?semt=ais_hybrid&w=740&q=80" class="banner-image" />
+        
+            
+        <img src="https://img.freepik.com/free-vector/modern-fashion-sale-banner-template_23-2148936502.jpg?semt=ais_hybrid&w=740&q=80" class="banner-image"/>
+     
+        
+</div>
+        
+
+     </div>  
+    </div>  
+    
+    
+
+    <!--service-->
+    <div class="service">
+      <div class="service-container-1">
+        <div>
+          <h2 class="description-title">We Provide Best</h2>
+          <h2 class="description-title">Customer Experience</h2>
+        </div>
+
+        <div>
+          <p class="heading-subtitle">|| we ensure that our customer have the best shopping</p>
+        </div>
+      </div>
+
+      <div class="service-container-2">
+        <div>
+          <i class="fa-regular fa-face-smile"></i>
+          <h4 class="service-title">Satisfaction Guarantee</h4>
+          <p class="sub-description">
+            We offer a 100% satisfaction guarantee — if you’re not fully happy
+            with your purchase, we’ll make it right or refund you.
+          </p>
+        </div>
+
+        <div>
+          <i class="fa-regular fa-face-bag"></i>
+          <h4 class="service-title">New Arrival Everyday</h4>
+          <p>
+            Discover our latest arrivals — fresh styles, new trends, and must-have picks just!..
+          </p>
+        </div>
+
+        <div>
+          <i class="fa-soild fa-van-shuttle"></i>
+          <h4 class="service-title">Fast & Free Shipping</h4>
+          <p>
+          Enjoy fast and free shipping on every order — delivered right to your door!
+          </p>
+        </div>
+      </div>
+    </div> 
+     
+    <div style = "pad: 20px;">
+        <h2>New Arrival</h2> 
+    </div>               
+   
+    <div class="new-arrival">
+      <div class="new-arrival-container">
+        <img
+          class="clothes-image"
+          src="https://thecollectionindia.com/cdn/shop/collections/8901256581134_2.jpg?v=1712410504"
+          alt=""
+        />
+        <button class="new-arrival-button" onclick="openPayment()">
+          Shop Now  <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <div class="new-arrival-container">
+        <img
+          class="clothes-image"
+          src="https://surhi.in/cdn/shop/files/5_125c6709-4ce4-47cd-a0e8-5e885b714201.jpg?v=1745579084&width=720"
+          alt=""
+        />
+        <button class="new-arrival-button" id="shopNow()">
+          Shop Now<i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <div class="new-arrival-container">
+        <img
+          class="clothes-image"
+          src="https://astonishadmire.in/cdn/shop/collections/DSC03414copy-copy_1280x1920_0a66f971-212d-4099-814d-7b3bba4f1769.jpg?v=1761061850&width=2400"
+          alt=""
+        />
+        <button class="new-arrival-button" id="shopNow()">
+          Shop Now<i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <div class="new-arrival-container">
+        <img
+          class="clothes-image"
+          src="https://img.theloom.in/live/media/catalog/product/cache/101a419f04e4161b4f9f2458eaa9a195/f/e/festive_421asd158_2_.jpg"
+          alt=""
+        />
+        <button class="new-arrival-button" id="shopNow()">
+          Shop Now<i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+       </div>
+
+      <div style = "pad: 20px;">
+        <h2>Most Wanted</h2> 
+    </div>               
+   
+    <div class="new-arrival">
+      <div class="new-arrival-container">
+        <img
+          class="clothes-image"
+          src="https://surhi.in/cdn/shop/files/DSC00341.jpg?v=1720863583&width=720"
+          alt=""
+        />
+        <button class="new-arrival-button" id="shopNow()">
+          Shop Now<i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <div class="new-arrival-container">
+        <img
+          class="clothes-image"
+          src="https://surhi.in/cdn/shop/files/1_d57634c2-2e6c-487f-9ae6-e7620b9b5d39.jpg?v=1745579334&width=720"
+          alt=""
+        />
+        <button class="new-arrival-button" id="shopNow()">
+          Shop Now<i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <div class="new-arrival-container">
+        <img
+          class="clothes-image"
+          src="https://surhi.in/cdn/shop/files/328A0491_c1e20632-81fb-426c-997a-25bf7a319187.jpg?v=1744633343&width=533"
+          alt=""
+        />
+        <button class="new-arrival-button" id="shopNow()">
+          Shop Now<i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <div class="new-arrival-container">
+        <img
+          class="clothes-image"
+          src="https://surhi.in/cdn/shop/files/DSC00037.jpg?v=1723886160&width=533"
+          alt=""
+        />
+        <button class="new-arrival-button" id="shopNow()">
+          Shop Now<i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </div> 
+    </div>
+
+    <!--News-->
+
+    <div class="news">
+        <h2>Join our News Letter</h2>
+        <p>Signup for our email newsletter to get exclusive discounts and updates and more</p> 
+        <div>
+            <input type="text" class="search ">
+        </div> 
+
+        <div>
+            <button class="subscribe-button">Subscribe</button>
+        </div>
+    </div>  
+
+
+
+
+    <!--Footer-->  
+
+     <div class="footer">
+        <div class="footer-container">
+            <div class="footer-box-1">
+                <h2 class="headingText">Nostra</h2> 
+                <p>Explore Nostra — your destination for style, comfort, and everyday essentials!</p> 
+                <div class="footer-icon-container">
+                    <i class="fa-brands fa-instagram" style="color: #ffffff;"></i> 
+                     <i class="fa-brands fa-twitter" style="color: #ffffff;"></i> 
+                     <i class="fa-brands fa-facebook" style="color: #ffffff;"></i>
+                     
+
+                </div>
+            </div>
+        </div> 
+        <p>@ 2026 Nostra.com</p>
+     </div> 
+
+    
+</div>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js">
+    </script>
+  </body>
+</html>

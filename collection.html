@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nostra</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome CDN Link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZmK9Oa6p/We3hVXnYw1u3L2ylzuqKfdKlfG/eSrtxUkn"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    /> 
+    <link rel="icon" href="favicon.ico" /> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <div>
+    <!--Navbar -->
+    <nav class="navbar">
+      <h1 class="title-heading">Nostra</h1>
+
+      <div class="navbar-links">
+           <p class="navbar-link"><a href="index.html">Home</a></p>
+        <p class="navbar-link"><a href="collection.html">Collections</a></p>
+        <p class="navbar-link"><a href="contact.html">Contact</a></p>
+      </div>
+
+      <div class="navbar-menu-toggle" onclick="showNavbar()">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </nav>
+    <!--Side Navbar-->
+    <div class="side-navbar">
+      <p style="text-align: right" onclick="closeNavbar()">
+        <i class="fa-solid fa-xmark"></i>
+      </p>
+
+      <div class="side-navbar-links">
+        <p class="side-navbar-link"><a href="index.html">Home</a></p>
+        <p class="side-navbar-link"><a href="collection.html">Collections</a></p>
+        <p class="side-navbar-link"><a href="contact.html">Contact</a></p>
+      </div>
+    </div>
+     
+    <!--Product--> 
+    <div class class="product-section "> 
+        
+            
+        <for class="product-search">
+            <input type="text" id="search" placeholder="Search"> 
+             
+             <i class="fa fa-solid fa-magnifying-glass"></i>  
+             
+            
+             <div class="cart-icon">
+             
+               <i class="fa fa-cart-shopping"></i>  
+               <span id="cart-count">0</span>  
+               
+               </div>    
+                </div> 
+                </form>
+             
+              
+        
+             
+        
+
+        <div class="products" id="products"> 
+
+            <div class="products-box">
+                 <img class="clothes-image" src="https://www.blackdenim.in/cdn/shop/files/0A0A6024_1.jpg?v=1726837920" alt="">
+            
+            <p class="price">White Shirt</p> 
+             <p class="price-tag">₹599</p>
+            <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </div>
+
+             <div class="products-box">
+                 <img class="clothes-image" src="https://assets.myntassets.com/w_412,q_30,dpr_3,fl_progressive,f_webp/assets/images/11896080/2022/8/2/85763484-7792-449d-887c-9db0d14dcc111659416376505-Roadster-Men-Black-Regular-Fit-Solid-Sustainable-Casual-Shir-1.jpg" alt="">
+            
+            <p class="price">Black Shirt</p> 
+            <p class="price-tag">₹599</p>
+           <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </div> 
+
+             <div class="products-box">
+                 <img class="clothes-image" src="https://static.cilory.com/722575-thickbox_default/pink-button-down-casual-shirt-with-overlap-flap.jpg.webp" alt="">
+           
+            <p class="price">Pink Shirt</p> 
+             <p class="price-tag">₹699</p> 
+            <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </div>
+
+             <div class="products-box">
+                 <img  class="clothes-image" src="https://www.hancockfashion.com/cdn/shop/files/16139RblueS_8.jpg?v=1734412352" alt="">
+           
+            <p class="price">Blue Shirt</p>
+            <p class="price-tag">₹799</p>
+           <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </div> 
+
+            
+            <div class="products-box">
+                 <img class="clothes-image" src="https://m.media-amazon.com/images/I/81i5mFoDpPL._AC_UY1100_.jpg" alt="">
+           
+            <p class="price">Green Shirt</p>
+            <p class="price-tag">₹799</p>
+             <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </div>
+
+             <div class="products-box">
+                 <img class="clothes-image" src="https://www.beyours.in/cdn/shop/files/wine-classic-shirt-4.jpg?v=1736316040&width=1200" alt="">
+           
+            <p class="price">Red Shirt</p>  
+            <p class="price-tag">₹899</p>
+            <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </div> 
+
+               <div class="products-box">
+                 <img class="clothes-image" src="https://m.media-amazon.com/images/I/61BBUfPbDwL._AC_UY1100_.jpg" alt="">
+            
+            <p class="price">Yellow Shirt</p>
+            <p class="price-tag">₹999</p>
+          <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </div>
+            
+
+             <div class="products-box">
+                 <img  class="clothes-image" src="https://assets.ajio.com/medias/sys_master/root/20231205/jVli/656e7b7cafa4cf41f5b4a09d/-473Wx593H-466852757-purple-MODEL.jpg" alt="">
+             
+            <p class="price">Purple Shirt</p>
+            <p class="price-tag">₹1099</p>
+            <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </div>
+          
+             <div class="products-box">
+                 <img  class="clothes-image" src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRTExXkGObxv_0Ch-laXQFIVmiSEbKWNizjvVlX0z0FwYMT18eqehjxXeZU3lEdP4ilsyAHb248vrbTRUesrCB1OLGXfg0oWFbwSg6EWtyYdIykhBvjpsOQiA" alt="">
+             
+            <p class="price">Grey Shirt</p>
+            <p class="price-tag">₹999</p>
+            <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </div> 
+
+             <div class="products-box">
+                 <img  class="clothes-image" src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQw9RYwpMEP98TsWPDGBmA33pmhlAmxJoGISt8S_ReA7Q5tQxMdvlibSDIDy9R4wLLi3ju_pGAoqcHIdxZlBRN7rRppR16_ZA" alt="">
+              
+            <p class="price">Brown Shirt</p>
+            <p class="price-tag">₹899</p>
+            <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </div>
+
+        </div> 
+
+          
+
+        </div>
+    </div>
+
+  
+    <!--Footer--> 
+
+     <div class="footer">
+        <div class="footer-container">
+            <div class="footer-box-1">
+                <h2 class="headingText">Nostra</h2> 
+                <p>Wear Confidence Every Day.!/Style That Speaks For You.!</p> 
+                <div class="footer-icon-container">
+                    <i class="fa-brands fa-instagram" style="color: #ffffff;"></i> 
+                     <i class="fa-brands fa-twitter" style="color: #ffffff;"></i> 
+                     <i class="fa-brands fa-facebook" style="color: #ffffff;"></i>
+                     
+
+                </div>
+            </div>
+        </div> 
+        <p>@ 2026 Nostra.com</p>
+     </div> 
+
+  </div>
+   
+  
+
+
+
+
+    <script src="collection.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+  </body>
+</html>
